@@ -1,4 +1,4 @@
-package Week3;
+package Week2;
 
 class Animal {
     void sound() {

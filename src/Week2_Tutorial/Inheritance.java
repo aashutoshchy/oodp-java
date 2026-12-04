@@ -1,4 +1,4 @@
-package week2Tutorial;
+package Week2_Tutorial;
 
 class Person {
 	String name;
